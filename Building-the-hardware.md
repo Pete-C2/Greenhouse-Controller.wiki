@@ -1,0 +1,3 @@
+More information to follow...
+
+When I have built version 1 of the hardware, schematics and photographs will follow.
