@@ -5,11 +5,11 @@ The XML configuration file should be self-explanatory. The following should be n
 * Multiple propagator definitions are possible.
 * Multiple lighting defintions are possible (but not tested).
 * A single air heating definition is accepted.
-* <ENABLED> value is Enabled or Disabled.
-* <STATUS> value for lighting is On or Off.
-* <TIME> value has only been tested for HH:MM.
+* "ENABLED" value is Enabled or Disabled.
+* "STATUS" value for lighting is On or Off.
+* "TIME" value has only been tested for HH:MM.
 * Temperature parameters have only been tested for Centigrade units.
-* <CALIBRATE> value should be set to the actual temperature for which a <MEASURED> value is the reported temperature.
+* "CALIBRATE" value should be set to the actual temperature for which a <MEASURED> value is the reported temperature.
 * Parameters are not validated.
 
 Command line options:
