@@ -7,16 +7,17 @@ Using the XML configuration file the system configuration is defined. Informatio
 The key features are:
 * Control relay(s) to turn on/off the heater(s), maintaining a controlled temperature.
 * Display temperature from the sensor(s).
+* Control of lighting based on the light level reading.
+* Control of heating to control low air temperature.
 * Log temperatures, humidity and light level to a CSV file.
 
 Minor features are:
-* Ability to cope with sensor faults - turns off the heater to avoid cooking the plants!
+* Ability to cope with sensor faults - turns off the propagator heater to avoid cooking the plants!
 * Configurable logging interval.
 * Configurable title.
 
-Incomplete/future features are:
+Possible future features are:
 * Individual temperature schedules per propagator.
-* Control of lighting based on the light level reading.
-* Automation of fans and heating to control air temperature.
+* Automation of fans to control high air temperature.
 * Automation of misting to control humidity.
 * Measurement of soil moisture and automated watering/alert.
