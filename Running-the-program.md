@@ -15,3 +15,4 @@ The XML configuration file should be self-explanatory. The following should be n
 Command line options:
 * --debug: Display information on measurements and system operation. Requires either a monitor connected or a remote session.
 * --display-config: Display the configuration as read from the XML file. Requires either a monitor connected or a remote session. Likely to scroll off the screen, so requires the user to scroll the screen back to view all the configuration.
+* --test-hardware: Run through a self-test of the hardware, using the configuration as read from the XML file. Reads all sensors and displays measurements. Switches every relay on and off with a delay to allow observation. Includes ability to test hardware that is built but not yet used in any sensor control.
