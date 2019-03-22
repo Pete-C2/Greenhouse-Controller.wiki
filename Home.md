@@ -9,7 +9,8 @@ The key features are:
 * Display temperature from the sensor(s).
 * Control of lighting based on the light level reading.
 * Control of heating to control low air temperature.
-* Log temperatures, humidity and light level to a CSV file.
+* Log temperatures, humidity and light level to a CSV file and Influx database.
+** The Influx database is ideal for graphical monitoring with Grafana.
 
 Minor features are:
 * Ability to cope with sensor faults - turns off the propagator heater to avoid cooking the plants!
