@@ -4,6 +4,7 @@ Run the program with the command:
 The XML configuration file should be self-explanatory. The following should be noted:
 * Multiple propagator definitions are possible.
 * Multiple lighting definitions are possible (but not tested).
+* When used in sunrise simulation mode, it is necessary to included the three default schedules. The second schedule is replaced each day with a new simulated sunrise time.
 * A single air heating definition is accepted.
 * "ENABLED" value is Enabled or Disabled.
 * "STATUS" value for lighting is On or Off.
